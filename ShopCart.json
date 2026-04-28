@@ -1,0 +1,11 @@
+{
+  "id": "ShopCart",
+  "name": "商店购物车",
+  "author": "{HKQ}",
+  "description": "在商店中右键标记想买的商品，右侧自动统计总价和剩余金币",
+  "version": "v0.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": ["BaseLib"],
+  "affects_gameplay": true
+}
